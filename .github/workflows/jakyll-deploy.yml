@@ -13,16 +13,16 @@ jobs:
         runs-on: ubuntu-latest
 
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v7
             - name: Use Node.js
-              uses: actions/setup-node@v3
+              uses: actions/setup-node@v7
               with:
-                  node-version: '18.x'
+                  node-version: '24'
             - run: npm ci
             - name: Build static
               run: npm run build --if-present
             - name: Deploy to gh-pages
-              uses: peaceiris/actions-gh-pages@v3
+              uses: peaceiris/actions-gh-pages@v4
               with:
                   github_token: ${{ secrets.GITHUB_TOKEN }}
                   publish_dir: ./build

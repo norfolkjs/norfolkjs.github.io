@@ -24,11 +24,14 @@
     ],
     "author": "",
     "license": "ISC",
+    "engines": {
+        "node": ">=22.12"
+    },
     "bugs": {
         "url": "https://github.com/norfolkjs/norfolkjs.github.io/issues"
     },
     "homepage": "https://github.com/norfolkjs/norfolkjs.github.io#readme",
     "dependencies": {
-        "jakyll": "^0.5.7"
+        "jakyll": "^0.7.0"
     }
 }
