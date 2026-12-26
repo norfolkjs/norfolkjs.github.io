@@ -28,4 +28,8 @@ Github: https://github.com/cosmicmeow
 X: @cosmic_meow
 From: Norfolk, VA
 
+Jakyll Developer: Brian Reed
+Github: https://github.com/iambriansreed
+From: Chesapeake, VA
+
 NodeBots Norfolk Designer: Trisha Tobias

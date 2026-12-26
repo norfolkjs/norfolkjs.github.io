@@ -23,7 +23,7 @@ Check out the open [bugs and enhancements](https://github.com/norfolkjs/norfolkj
 
 ## Local development
 
-Local build requirements: Node, NPM
+Local build requirements: Node 22.12 or newer, NPM
 
 https://nodejs.org/en/learn/getting-started/how-to-install-nodejs
 
